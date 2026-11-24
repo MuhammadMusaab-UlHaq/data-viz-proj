@@ -1,0 +1,19 @@
+# datasets are too big for git; get them with scripts/download_data.py
+data/raw/*
+data/clean/*
+!data/raw/.gitkeep
+!data/clean/.gitkeep
+
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
+
+# Power BI temp files
+~$*.pbix
+*.pbix.bak
+
+.DS_Store
+Thumbs.db
+desktop.ini
