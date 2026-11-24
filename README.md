@@ -1,26 +1,27 @@
-# NYC Traffic Crashes 2025-26 (CS 366 Data Visualization Project)
+# NYC Motor Vehicle Collisions
 
-## Team
-- Muhammad Musaab Ul Haq
-- Ammar Ahmed Chisti
-- Farida Muhammadi
-- Hisham
+Data visualization project for CS 366 (Data Visualization) at NUST SEECS.
+
+We look at NYPD motor vehicle collision reports for New York City from July 2012 onwards: where and when crashes happen, what the police record as their causes, and who gets hurt.
 
 ## Data
-Two linked tables from NYC Open Data (NYPD crash reports), crash dates from 1 Jan 2025 onward:
 
-| Table | Dataset ID | Link |
-| --- | --- | --- |
-| Crashes | h9gi-nx95 | https://data.cityofnewyork.us/Public-Safety/Motor-Vehicle-Collisions-Crashes/h9gi-nx95 |
-| Person | f55k-p6yu | https://data.cityofnewyork.us/Public-Safety/Motor-Vehicle-Collisions-Person/f55k-p6yu |
+Two tables from NYC Open Data, linked by `collision_id`:
 
-The CSVs are not in git (too big). Get them by running `notebooks/00_download_data.ipynb`.
+* Crashes: https://data.cityofnewyork.us/Public-Safety/Motor-Vehicle-Collisions-Crashes/h9gi-nx95
+* Person: https://data.cityofnewyork.us/Public-Safety/Motor-Vehicle-Collisions-Person/f55k-p6yu
 
-Files land in `data/raw/` with the download date in the name. The data updates daily, so quote that date in the report.
+The CSVs are too big for git. Run `notebooks/00_download_data.ipynb` to download them into `data/raw/`. The data is updated daily, so the file names include the download date.
 
-Credit: NYPD and NYC Open Data.
+## Structure
 
-## Layout
-- `data/raw/` original downloads, never edited
-- `data/clean/` cleaned outputs
-- `notebooks/` all work, numbered in run order (00_download, 01_cleaning, ...)
+    data/raw/      original downloads (never edited)
+    data/clean/    cleaned data
+    notebooks/     notebooks, numbered in the order they should be run
+
+## Team
+
+* Muhammad Musaab Ul Haq
+* Ammar Ahmed Chisti
+* Farida Muhammadi
+* Hisham
