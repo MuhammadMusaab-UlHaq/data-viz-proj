@@ -1,4 +1,4 @@
-# datasets are too big for git; get them with scripts/download_data.py
+# datasets are too big for git; get them with notebooks/00_download_data.ipynb
 data/raw/*
 data/clean/*
 !data/raw/.gitkeep
