@@ -1,0 +1,237 @@
+zip_code,borough,crashes,cluster,cluster_name,pc1,pc2,log_crashes,injured_per_100,killed_per_1000,pedestrian_share,cyclist_share,night_share,weekend_share
+10000,MANHATTAN,844,,"Not grouped (Central Park, not a postal area)",,,,,,,,,
+10001,MANHATTAN,18765,3,Manhattan: pedestrians & cyclists,-2.896,1.494,4.273,19.089,1.172,36.459,20.228,17.815,24.823
+10002,MANHATTAN,20657,2,"Night & weekend, high injury",0.07,3.158,4.315,31.491,1.694,23.96,19.388,23.876,30.963
+10003,MANHATTAN,12595,3,Manhattan: pedestrians & cyclists,-2.364,3.231,4.1,27.027,1.112,33.002,31.568,21.588,28.615
+10004,MANHATTAN,3177,3,Manhattan: pedestrians & cyclists,-2.402,-1.845,3.502,19.075,0.944,23.481,7.882,13.189,19.515
+10005,MANHATTAN,1836,3,Manhattan: pedestrians & cyclists,-5.463,-0.9,3.264,18.464,0.0,41.593,23.304,12.691,16.885
+10006,MANHATTAN,1857,3,Manhattan: pedestrians & cyclists,-3.23,-0.635,3.269,18.848,0.0,24.286,17.714,13.786,22.94
+10007,MANHATTAN,5335,3,Manhattan: pedestrians & cyclists,-3.908,-0.736,3.727,22.699,0.562,33.278,21.17,12.727,18.575
+10009,MANHATTAN,7976,3,Manhattan: pedestrians & cyclists,-1.022,2.825,3.902,32.259,1.505,28.124,25.687,22.38,29.564
+10010,MANHATTAN,10795,3,Manhattan: pedestrians & cyclists,-1.361,1.663,4.033,30.375,1.204,25.608,21.385,20.102,25.493
+10011,MANHATTAN,13249,3,Manhattan: pedestrians & cyclists,-2.5,2.707,4.122,19.949,1.208,31.854,26.175,21.805,27.338
+10012,MANHATTAN,9691,3,Manhattan: pedestrians & cyclists,-2.13,3.627,3.986,23.599,0.516,30.585,27.356,23.362,30.771
+10013,MANHATTAN,18400,3,Manhattan: pedestrians & cyclists,-2.247,0.992,4.265,18.87,1.033,29.991,16.414,16.293,26.071
+10014,MANHATTAN,8897,3,Manhattan: pedestrians & cyclists,-1.839,2.178,3.949,20.243,1.236,27.704,20.033,22.446,26.998
+10016,MANHATTAN,21117,3,Manhattan: pedestrians & cyclists,-2.128,1.43,4.325,25.861,0.758,29.651,19.025,18.322,24.071
+10017,MANHATTAN,12289,3,Manhattan: pedestrians & cyclists,-2.588,0.429,4.09,23.403,1.058,30.149,17.792,17.284,20.962
+10018,MANHATTAN,13837,3,Manhattan: pedestrians & cyclists,-3.299,1.014,4.141,16.174,0.867,36.489,18.711,16.427,24.369
+10019,MANHATTAN,20435,3,Manhattan: pedestrians & cyclists,-2.905,1.474,4.31,20.152,0.979,33.954,21.46,17.827,24.062
+10020,MANHATTAN,897,3,Manhattan: pedestrians & cyclists,-4.654,0.372,2.953,18.395,0.0,35.758,24.848,18.618,19.955
+10021,MANHATTAN,9489,3,Manhattan: pedestrians & cyclists,-2.108,-1.215,3.977,21.983,2.002,25.226,14.489,13.363,19.77
+10022,MANHATTAN,20061,3,Manhattan: pedestrians & cyclists,-2.271,1.626,4.302,20.961,1.196,29.96,19.39,20.268,23.703
+10023,MANHATTAN,9941,3,Manhattan: pedestrians & cyclists,-2.763,-0.201,3.997,22.312,2.012,31.948,22.699,13.117,22.623
+10024,MANHATTAN,9107,3,Manhattan: pedestrians & cyclists,-2.509,-0.707,3.959,22.62,1.098,25.459,18.261,11.628,22.719
+10025,MANHATTAN,12042,1,Typical,-1.41,-0.693,4.081,26.2,2.74,26.819,17.158,13.303,22.737
+10026,MANHATTAN,5601,1,Typical,-0.811,0.238,3.748,36.797,2.142,23.3,23.058,15.122,25.531
+10027,MANHATTAN,14582,1,Typical,-0.363,0.861,4.164,34.824,1.44,21.671,16.199,17.144,26.272
+10028,MANHATTAN,6350,3,Manhattan: pedestrians & cyclists,-2.511,-0.269,3.803,23.921,1.417,32.657,17.016,13.654,23.386
+10029,MANHATTAN,18577,1,Typical,-0.599,0.227,4.269,32.056,1.776,22.345,13.844,16.628,23.427
+10030,MANHATTAN,5636,1,Typical,-1.15,0.795,3.751,35.486,0.532,23.565,17.224,17.672,25.018
+10031,MANHATTAN,8516,1,Typical,-0.731,0.799,3.93,30.93,1.409,23.432,15.646,17.532,26.703
+10032,MANHATTAN,11525,1,Typical,-0.491,0.719,4.062,30.976,1.388,22.616,12.103,18.534,25.388
+10033,MANHATTAN,10529,1,Typical,-0.049,1.179,4.022,28.331,2.184,24.717,11.045,20.591,27.562
+10034,MANHATTAN,8241,2,"Night & weekend, high injury",0.93,3.192,3.916,31.562,0.849,21.511,7.094,27.181,32.545
+10035,MANHATTAN,16804,1,Typical,-0.239,-0.337,4.225,32.236,1.488,19.221,8.471,15.74,23.125
+10036,MANHATTAN,19523,3,Manhattan: pedestrians & cyclists,-2.52,2.568,4.291,18.266,0.922,36.942,19.28,20.735,27.988
+10037,MANHATTAN,6384,1,Typical,-0.15,0.056,3.805,34.289,1.88,22.672,11.767,16.62,25.862
+10038,MANHATTAN,5145,3,Manhattan: pedestrians & cyclists,-2.946,-0.355,3.711,22.702,0.583,27.839,17.421,15.044,20.68
+10039,MANHATTAN,4994,0,Outer residential: fewer but deadlier crashes,0.3,0.022,3.698,35.923,1.201,16.056,9.111,17.501,26.051
+10040,MANHATTAN,4612,2,"Night & weekend, high injury",0.865,2.536,3.664,30.963,2.385,24.878,10.91,26.106,31.743
+10041,MANHATTAN,25,,Not grouped (fewer than 300 crashes),,,,,,,,,
+10044,MANHATTAN,2,,Not grouped (fewer than 300 crashes),,,,,,,,,
+10045,MANHATTAN,13,,Not grouped (fewer than 300 crashes),,,,,,,,,
+10048,MANHATTAN,36,,Not grouped (fewer than 300 crashes),,,,,,,,,
+10055,MANHATTAN,4,,Not grouped (fewer than 300 crashes),,,,,,,,,
+10065,MANHATTAN,13580,3,Manhattan: pedestrians & cyclists,-2.226,0.317,4.133,19.816,0.663,23.444,14.704,16.973,22.393
+10069,MANHATTAN,586,0,Outer residential: fewer but deadlier crashes,0.385,-0.619,2.768,37.713,1.706,16.667,9.459,18.43,26.451
+10075,MANHATTAN,4359,3,Manhattan: pedestrians & cyclists,-2.705,-1.129,3.639,21.243,2.524,35.326,16.329,13.375,20.624
+10080,MANHATTAN,1,,Not grouped (fewer than 300 crashes),,,,,,,,,
+10103,MANHATTAN,13,,Not grouped (fewer than 300 crashes),,,,,,,,,
+10105,MANHATTAN,33,,Not grouped (fewer than 300 crashes),,,,,,,,,
+10106,MANHATTAN,6,,Not grouped (fewer than 300 crashes),,,,,,,,,
+10107,MANHATTAN,7,,Not grouped (fewer than 300 crashes),,,,,,,,,
+10110,MANHATTAN,18,,Not grouped (fewer than 300 crashes),,,,,,,,,
+10111,MANHATTAN,28,,Not grouped (fewer than 300 crashes),,,,,,,,,
+10112,MANHATTAN,30,,Not grouped (fewer than 300 crashes),,,,,,,,,
+10115,MANHATTAN,29,,Not grouped (fewer than 300 crashes),,,,,,,,,
+10118,MANHATTAN,67,,Not grouped (fewer than 300 crashes),,,,,,,,,
+10119,MANHATTAN,303,3,Manhattan: pedestrians & cyclists,-5.204,0.385,2.481,15.512,0.0,31.915,34.043,17.162,22.442
+10120,MANHATTAN,24,,Not grouped (fewer than 300 crashes),,,,,,,,,
+10121,MANHATTAN,99,,Not grouped (fewer than 300 crashes),,,,,,,,,
+10122,MANHATTAN,4,,Not grouped (fewer than 300 crashes),,,,,,,,,
+10123,MANHATTAN,30,,Not grouped (fewer than 300 crashes),,,,,,,,,
+10128,MANHATTAN,8854,3,Manhattan: pedestrians & cyclists,-2.053,-0.533,3.947,21.922,2.146,27.653,17.602,13.598,23.029
+10151,MANHATTAN,5,,Not grouped (fewer than 300 crashes),,,,,,,,,
+10152,MANHATTAN,5,,Not grouped (fewer than 300 crashes),,,,,,,,,
+10153,MANHATTAN,26,,Not grouped (fewer than 300 crashes),,,,,,,,,
+10154,MANHATTAN,13,,Not grouped (fewer than 300 crashes),,,,,,,,,
+10155,MANHATTAN,18,,Not grouped (fewer than 300 crashes),,,,,,,,,
+10158,MANHATTAN,5,,Not grouped (fewer than 300 crashes),,,,,,,,,
+10162,MANHATTAN,1,,Not grouped (fewer than 300 crashes),,,,,,,,,
+10165,MANHATTAN,78,,Not grouped (fewer than 300 crashes),,,,,,,,,
+10166,MANHATTAN,1,,Not grouped (fewer than 300 crashes),,,,,,,,,
+10167,MANHATTAN,8,,Not grouped (fewer than 300 crashes),,,,,,,,,
+10168,MANHATTAN,200,,Not grouped (fewer than 300 crashes),,,,,,,,,
+10169,MANHATTAN,104,,Not grouped (fewer than 300 crashes),,,,,,,,,
+10170,MANHATTAN,13,,Not grouped (fewer than 300 crashes),,,,,,,,,
+10171,MANHATTAN,8,,Not grouped (fewer than 300 crashes),,,,,,,,,
+10172,MANHATTAN,174,,Not grouped (fewer than 300 crashes),,,,,,,,,
+10173,MANHATTAN,6,,Not grouped (fewer than 300 crashes),,,,,,,,,
+10174,MANHATTAN,12,,Not grouped (fewer than 300 crashes),,,,,,,,,
+10176,MANHATTAN,4,,Not grouped (fewer than 300 crashes),,,,,,,,,
+10177,MANHATTAN,14,,Not grouped (fewer than 300 crashes),,,,,,,,,
+10178,MANHATTAN,14,,Not grouped (fewer than 300 crashes),,,,,,,,,
+10179,MANHATTAN,5,,Not grouped (fewer than 300 crashes),,,,,,,,,
+10271,MANHATTAN,28,,Not grouped (fewer than 300 crashes),,,,,,,,,
+10278,MANHATTAN,97,,Not grouped (fewer than 300 crashes),,,,,,,,,
+10279,MANHATTAN,16,,Not grouped (fewer than 300 crashes),,,,,,,,,
+10280,MANHATTAN,352,3,Manhattan: pedestrians & cyclists,-3.651,-1.809,2.547,20.17,2.841,47.222,16.667,12.216,22.159
+10281,MANHATTAN,119,,Not grouped (fewer than 300 crashes),,,,,,,,,
+10282,MANHATTAN,270,,Not grouped (fewer than 300 crashes),,,,,,,,,
+10301,STATEN ISLAND,10091,1,Typical,-0.429,-0.872,4.004,30.829,0.892,18.526,4.872,14.161,23.427
+10302,STATEN ISLAND,3840,0,Outer residential: fewer but deadlier crashes,0.57,-0.485,3.584,36.667,2.083,23.941,4.661,15.729,27.37
+10303,STATEN ISLAND,5283,0,Outer residential: fewer but deadlier crashes,0.425,-0.331,3.723,34.109,1.136,17.81,3.927,16.146,26.935
+10304,STATEN ISLAND,11247,0,Outer residential: fewer but deadlier crashes,0.31,-0.939,4.051,31.057,1.6,15.01,3.76,15.062,23.873
+10305,STATEN ISLAND,10807,0,Outer residential: fewer but deadlier crashes,0.841,-1.648,4.034,33.515,2.128,12.812,2.359,12.871,23.957
+10306,STATEN ISLAND,12973,0,Outer residential: fewer but deadlier crashes,0.488,-1.819,4.113,32.907,1.85,14.256,2.912,10.815,24.189
+10307,STATEN ISLAND,1699,0,Outer residential: fewer but deadlier crashes,0.586,-1.292,3.23,22.837,3.531,18.274,5.076,15.421,28.782
+10308,STATEN ISLAND,3891,0,Outer residential: fewer but deadlier crashes,1.074,-1.631,3.59,32.588,2.57,12.911,2.504,14.212,25.675
+10309,STATEN ISLAND,7060,0,Outer residential: fewer but deadlier crashes,1.383,-1.279,3.849,29.731,2.266,8.511,1.371,14.193,27.564
+10310,STATEN ISLAND,5708,0,Outer residential: fewer but deadlier crashes,0.552,-0.651,3.756,35.074,1.577,17.255,4.774,15.329,26.209
+10312,STATEN ISLAND,10384,0,Outer residential: fewer but deadlier crashes,0.959,-1.517,4.016,32.531,2.022,11.65,2.148,12.702,25.414
+10314,STATEN ISLAND,20670,0,Outer residential: fewer but deadlier crashes,1.132,-1.375,4.315,34.335,2.129,11.693,1.694,13.314,23.986
+10451,BRONX,16749,1,Typical,0.23,-0.118,4.224,38.277,1.612,20.488,8.372,16.479,23.309
+10452,BRONX,16718,2,"Night & weekend, high injury",1.323,1.033,4.223,37.379,1.735,16.932,5.018,21.348,26.833
+10453,BRONX,13907,2,"Night & weekend, high injury",1.54,1.453,4.143,43.59,1.294,18.668,6.118,21.191,28.561
+10454,BRONX,14757,1,Typical,0.89,-0.084,4.169,38.416,1.762,14.574,6.708,18.263,23.494
+10455,BRONX,10527,1,Typical,0.763,-0.573,4.022,42.89,2.47,20.216,9.601,15.778,23.273
+10456,BRONX,12629,1,Typical,-0.053,0.885,4.101,39.892,1.109,28.979,8.789,17.547,26.661
+10457,BRONX,17461,2,"Night & weekend, high injury",0.788,0.68,4.242,40.124,1.374,18.834,7.226,19.294,25.067
+10458,BRONX,15588,1,Typical,-0.32,-0.059,4.193,35.219,1.219,26.139,7.079,14.684,25.218
+10459,BRONX,12592,1,Typical,0.74,-0.041,4.1,40.82,1.747,19.682,6.819,17.344,24.261
+10460,BRONX,17148,2,"Night & weekend, high injury",1.282,0.11,4.234,39.789,1.808,15.67,5.573,17.215,26.195
+10461,BRONX,14402,1,Typical,0.566,-1.231,4.158,36.474,2.222,18.373,4.636,13.588,23.094
+10462,BRONX,12516,1,Typical,-0.001,-0.176,4.097,34.62,1.278,21.384,6.99,15.101,25.559
+10463,BRONX,12989,1,Typical,0.544,-0.253,4.114,33.02,2.079,20.505,5.445,15.621,26.553
+10464,BRONX,1384,2,"Night & weekend, high injury",4.114,0.883,3.141,46.315,2.89,6.047,5.891,18.064,40.751
+10465,BRONX,11460,2,"Night & weekend, high injury",2.141,-0.388,4.059,40.716,1.92,8.063,2.282,16.92,27.182
+10466,BRONX,15331,2,"Night & weekend, high injury",1.408,0.411,4.186,38.752,1.761,17.929,3.586,17.755,28.113
+10467,BRONX,20189,1,Typical,0.681,-0.282,4.305,36.114,2.031,21.167,4.678,15.33,25.489
+10468,BRONX,14364,2,"Night & weekend, high injury",0.77,0.908,4.157,40.309,1.601,24.806,6.485,18.874,27.256
+10469,BRONX,13322,2,"Night & weekend, high injury",2.166,0.656,4.125,45.789,1.351,14.613,3.334,17.37,30.408
+10470,BRONX,5350,2,"Night & weekend, high injury",1.38,-0.027,3.728,36.299,1.869,13.73,2.869,19.664,26.561
+10471,BRONX,5584,0,Outer residential: fewer but deadlier crashes,2.195,-0.805,3.747,37.661,3.044,9.481,2.594,17.944,26.54
+10472,BRONX,14548,2,"Night & weekend, high injury",1.515,0.264,4.163,36.94,2.75,17.104,6.262,18.552,27.179
+10473,BRONX,10020,0,Outer residential: fewer but deadlier crashes,1.115,-0.33,4.001,34.83,2.295,17.165,4.071,16.657,26.756
+10474,BRONX,7555,0,Outer residential: fewer but deadlier crashes,0.076,-1.532,3.878,27.426,3.044,14.893,4.296,19.656,16.889
+10475,BRONX,9244,0,Outer residential: fewer but deadlier crashes,1.897,-0.69,3.966,37.505,2.596,14.695,2.034,14.366,29.424
+10803,BRONX,2,,Not grouped (fewer than 300 crashes),,,,,,,,,
+11001,QUEENS,689,0,Outer residential: fewer but deadlier crashes,-0.071,-1.921,2.838,33.817,0.0,8.155,4.292,12.337,26.27
+11004,QUEENS,3657,0,Outer residential: fewer but deadlier crashes,0.809,-2.206,3.563,34.4,2.461,14.207,2.684,11.731,24.665
+11005,QUEENS,277,,Not grouped (fewer than 300 crashes),,,,,,,,,
+11040,QUEENS,644,0,Outer residential: fewer but deadlier crashes,-0.001,-4.101,2.809,29.193,3.106,12.632,2.105,10.559,19.565
+11101,QUEENS,29536,1,Typical,-0.532,-0.297,4.47,29.571,1.287,13.691,11.423,16.495,20.626
+11102,QUEENS,7438,1,Typical,-0.754,0.591,3.871,29.551,0.672,21.153,11.394,17.37,26.607
+11103,QUEENS,9699,2,"Night & weekend, high injury",0.558,2.053,3.987,32.838,1.34,18.105,13.071,22.27,30.343
+11104,QUEENS,3813,1,Typical,-0.613,0.374,3.581,36.926,1.574,24.752,17.044,16.575,26.357
+11105,QUEENS,5898,0,Outer residential: fewer but deadlier crashes,0.493,-0.522,3.771,29.315,3.73,22.616,10.851,15.734,27.382
+11106,QUEENS,8004,1,Typical,-0.196,0.298,3.903,36.144,1.874,24.312,13.377,16.579,25.962
+11109,QUEENS,193,,Not grouped (fewer than 300 crashes),,,,,,,,,
+11201,BROOKLYN,29535,1,Typical,-1.414,0.364,4.47,24.838,0.677,19.141,13.146,16.821,22.143
+11203,BROOKLYN,23702,2,"Night & weekend, high injury",2.135,1.168,4.375,48.89,1.266,15.089,5.758,19.036,28.761
+11204,BROOKLYN,13395,1,Typical,-1.036,-0.426,4.127,34.983,1.792,27.728,14.692,12.997,23.27
+11205,BROOKLYN,13449,1,Typical,-1.235,-0.134,4.129,33.965,1.19,16.667,20.899,15.161,21.087
+11206,BROOKLYN,19853,1,Typical,-0.586,0.68,4.298,36.876,1.813,22.129,19.301,17.353,23.175
+11207,BROOKLYN,38381,2,"Night & weekend, high injury",1.863,0.999,4.584,43.628,1.537,13.836,5.618,19.265,27.076
+11208,BROOKLYN,23795,2,"Night & weekend, high injury",1.63,1.249,4.376,41.605,1.471,17.172,5.576,19.71,28.779
+11209,BROOKLYN,11893,1,Typical,-0.121,-0.489,4.075,31.708,2.102,22.445,9.51,13.739,25.948
+11210,BROOKLYN,13922,1,Typical,0.305,-0.155,4.144,43.471,0.862,20.547,7.586,15.113,24.084
+11211,BROOKLYN,20138,1,Typical,-0.348,1.202,4.304,33.99,1.589,18.395,18.642,19.555,24.461
+11212,BROOKLYN,21719,2,"Night & weekend, high injury",1.375,0.955,4.337,45.149,1.427,20.636,6.323,18.353,27.584
+11213,BROOKLYN,18811,2,"Night & weekend, high injury",0.908,0.714,4.274,43.06,1.435,20.893,7.973,18.005,26.192
+11214,BROOKLYN,17210,1,Typical,0.286,-0.147,4.236,32.65,2.208,22.432,9.015,13.661,27.856
+11215,BROOKLYN,15185,1,Typical,-1.955,-0.792,4.181,29.009,0.79,17.682,20.58,10.919,21.594
+11216,BROOKLYN,15776,2,"Night & weekend, high injury",0.545,1.137,4.198,39.649,1.521,19.924,13.171,18.573,27.402
+11217,BROOKLYN,15316,1,Typical,-1.369,0.063,4.185,29.779,1.11,20.773,18.458,13.874,24.132
+11218,BROOKLYN,13773,1,Typical,-0.665,-0.623,4.139,36.477,1.888,22.733,14.02,14.274,21.375
+11219,BROOKLYN,13097,1,Typical,-2.326,-0.59,4.117,32.244,1.145,33.176,15.55,12.995,19.615
+11220,BROOKLYN,23062,1,Typical,0.077,0.062,4.363,34.563,1.951,21.619,10.841,15.077,25.41
+11221,BROOKLYN,17220,2,"Night & weekend, high injury",0.6,1.799,4.236,40.54,0.929,17.622,14.678,20.023,28.525
+11222,BROOKLYN,16291,1,Typical,-1.017,-0.577,4.212,25.051,1.289,11.945,14.213,15.591,21.055
+11223,BROOKLYN,15094,1,Typical,-0.237,-0.583,4.179,36.319,1.789,22.599,10.347,13.674,23.546
+11224,BROOKLYN,7941,1,Typical,-0.75,-0.453,3.9,33.497,1.259,27.191,8.689,13.449,25.312
+11225,BROOKLYN,12296,1,Typical,0.186,0.539,4.09,40.33,0.895,18.571,12.113,16.68,26.0
+11226,BROOKLYN,20765,1,Typical,0.515,1.083,4.317,43.318,1.156,23.14,11.72,16.961,27.59
+11228,BROOKLYN,8600,0,Outer residential: fewer but deadlier crashes,1.31,-0.963,3.934,36.988,2.674,13.983,6.461,14.058,26.744
+11229,BROOKLYN,13619,1,Typical,0.206,-1.615,4.134,39.695,3.157,25.95,8.772,11.411,22.05
+11230,BROOKLYN,16340,1,Typical,-0.912,-1.183,4.213,34.829,1.836,24.838,10.488,12.889,19.841
+11231,BROOKLYN,11726,1,Typical,-0.816,-1.12,4.069,25.942,0.853,11.828,9.6,12.98,22.744
+11232,BROOKLYN,11954,1,Typical,-0.327,-0.528,4.078,35.21,1.422,13.37,14.411,15.568,21.583
+11233,BROOKLYN,19572,2,"Night & weekend, high injury",1.181,0.94,4.292,40.486,1.533,18.959,7.066,18.603,27.917
+11234,BROOKLYN,26515,2,"Night & weekend, high injury",1.921,-0.07,4.423,39.883,1.961,11.687,3.632,15.497,28.097
+11235,BROOKLYN,19518,1,Typical,0.01,-0.872,4.29,33.523,2.101,22.418,7.412,12.276,24.726
+11236,BROOKLYN,25584,2,"Night & weekend, high injury",2.872,0.721,4.408,47.991,2.462,13.475,3.8,18.848,29.073
+11237,BROOKLYN,12545,1,Typical,-0.603,1.171,4.098,30.211,1.355,22.091,15.603,18.868,26.632
+11238,BROOKLYN,13170,1,Typical,-0.431,0.617,4.12,38.907,1.139,18.72,18.895,16.325,24.776
+11239,BROOKLYN,4264,2,"Night & weekend, high injury",2.114,-0.267,3.63,37.265,2.814,16.052,1.999,16.721,31.262
+11241,BROOKLYN,1,,Not grouped (fewer than 300 crashes),,,,,,,,,
+11242,BROOKLYN,2,,Not grouped (fewer than 300 crashes),,,,,,,,,
+11249,BROOKLYN,9154,1,Typical,-0.251,0.947,3.962,31.101,1.311,14.061,16.369,20.363,25.005
+11251,BROOKLYN,7,,Not grouped (fewer than 300 crashes),,,,,,,,,
+11354,QUEENS,18033,1,Typical,-0.772,-0.675,4.256,27.322,2.052,29.13,7.031,12.083,25.586
+11355,QUEENS,16764,1,Typical,-0.609,0.072,4.224,29.372,1.849,30.071,8.295,14.102,27.01
+11356,QUEENS,5874,0,Outer residential: fewer but deadlier crashes,-0.854,-0.696,3.769,22.285,1.021,20.0,4.411,15.134,25.298
+11357,QUEENS,10022,0,Outer residential: fewer but deadlier crashes,1.155,-1.11,4.001,35.701,1.297,8.716,2.228,13.7,26.003
+11358,QUEENS,8089,0,Outer residential: fewer but deadlier crashes,-0.558,-1.089,3.908,28.52,1.236,20.371,6.215,11.88,25.615
+11359,QUEENS,51,,Not grouped (fewer than 300 crashes),,,,,,,,,
+11360,QUEENS,3583,0,Outer residential: fewer but deadlier crashes,0.674,-1.287,3.554,31.845,1.116,10.83,2.009,13.48,27.296
+11361,QUEENS,9395,0,Outer residential: fewer but deadlier crashes,-0.871,-1.502,3.973,24.204,1.064,18.914,4.729,10.601,24.907
+11362,QUEENS,8686,0,Outer residential: fewer but deadlier crashes,1.123,-1.778,3.939,32.19,1.382,5.199,0.641,12.169,25.535
+11363,QUEENS,3228,0,Outer residential: fewer but deadlier crashes,-0.254,-1.699,3.509,28.005,0.31,8.729,3.757,11.896,25.372
+11364,QUEENS,11208,0,Outer residential: fewer but deadlier crashes,1.252,-2.092,4.05,32.227,2.498,7.335,1.703,12.277,23.733
+11365,QUEENS,8413,0,Outer residential: fewer but deadlier crashes,0.838,-1.601,3.925,30.691,2.377,11.683,3.151,13.503,24.605
+11366,QUEENS,3791,0,Outer residential: fewer but deadlier crashes,-0.851,-2.892,3.579,34.16,1.319,18.462,4.923,9.259,19.335
+11367,QUEENS,12386,0,Outer residential: fewer but deadlier crashes,1.057,-1.267,4.093,36.985,2.099,12.134,2.388,15.921,21.815
+11368,QUEENS,22584,2,"Night & weekend, high injury",1.223,2.264,4.354,36.849,1.727,18.526,12.403,21.506,31.376
+11369,QUEENS,10314,2,"Night & weekend, high injury",1.83,0.678,4.013,37.842,2.036,10.729,5.53,21.282,27.341
+11370,QUEENS,7274,2,"Night & weekend, high injury",0.817,0.177,3.862,35.194,0.962,11.102,6.155,18.449,26.56
+11371,QUEENS,1,,Not grouped (fewer than 300 crashes),,,,,,,,,
+11372,QUEENS,13372,2,"Night & weekend, high injury",0.272,3.052,4.126,32.8,2.019,28.847,17.199,22.958,33.039
+11373,QUEENS,17022,1,Typical,-0.491,0.983,4.231,29.027,1.762,29.37,11.306,16.367,29.033
+11374,QUEENS,8349,1,Typical,-0.641,-0.993,3.922,28.818,1.797,26.518,6.196,11.977,25.835
+11375,QUEENS,18963,1,Typical,0.149,-0.52,4.278,32.658,0.896,15.153,4.316,14.866,24.073
+11377,QUEENS,20539,2,"Night & weekend, high injury",0.997,0.964,4.313,37.013,1.655,14.327,9.953,19.806,26.52
+11378,QUEENS,14825,0,Outer residential: fewer but deadlier crashes,0.981,-0.438,4.171,32.742,2.293,8.858,6.608,19.339,21.99
+11379,QUEENS,6834,0,Outer residential: fewer but deadlier crashes,0.363,-0.665,3.835,31.797,2.049,17.238,8.23,14.004,27.275
+11385,QUEENS,24340,1,Typical,0.482,0.656,4.386,32.634,1.438,17.084,8.862,17.021,27.539
+11411,QUEENS,7085,2,"Night & weekend, high injury",3.512,0.989,3.85,48.751,2.258,7.205,1.614,23.303,29.725
+11412,QUEENS,9188,2,"Night & weekend, high injury",2.323,0.961,3.963,46.18,1.088,11.357,3.809,19.471,30.529
+11413,QUEENS,15141,2,"Night & weekend, high injury",2.309,0.296,4.18,43.121,1.453,8.396,1.862,18.777,27.713
+11414,QUEENS,7019,2,"Night & weekend, high injury",2.477,0.18,3.846,39.365,2.28,8.924,2.555,19.091,29.876
+11415,QUEENS,3595,0,Outer residential: fewer but deadlier crashes,-1.404,-2.218,3.556,26.398,1.669,22.513,7.016,11.46,20.529
+11416,QUEENS,5353,0,Outer residential: fewer but deadlier crashes,0.474,-0.745,3.729,37.063,1.308,16.374,5.776,14.683,25.817
+11417,QUEENS,8702,2,"Night & weekend, high injury",1.245,-0.153,3.94,37.612,1.609,13.508,4.563,16.881,27.189
+11418,QUEENS,11557,1,Typical,0.617,0.015,4.063,30.847,1.817,15.923,4.462,18.924,24.998
+11419,QUEENS,10994,2,"Night & weekend, high injury",1.803,1.841,4.041,35.656,2.183,21.653,5.502,20.775,34.264
+11420,QUEENS,15721,2,"Night & weekend, high injury",2.776,1.277,4.196,41.492,1.972,10.116,2.411,21.812,30.73
+11421,QUEENS,7203,2,"Night & weekend, high injury",0.947,0.986,3.858,33.472,2.082,19.415,8.697,19.631,30.126
+11422,QUEENS,12254,2,"Night & weekend, high injury",2.593,0.087,4.088,43.398,1.795,7.303,1.667,18.231,28.513
+11423,QUEENS,8068,0,Outer residential: fewer but deadlier crashes,1.15,-0.736,3.907,40.431,1.363,13.382,2.872,15.667,25.05
+11426,QUEENS,5039,0,Outer residential: fewer but deadlier crashes,1.226,-1.068,3.702,36.039,0.992,5.327,2.142,15.539,25.64
+11427,QUEENS,7158,0,Outer residential: fewer but deadlier crashes,1.124,-1.914,3.855,37.762,1.816,9.021,1.62,13.37,22.702
+11428,QUEENS,4392,0,Outer residential: fewer but deadlier crashes,0.818,-0.598,3.643,36.27,1.366,17.261,3.002,14.891,28.119
+11429,QUEENS,7568,2,"Night & weekend, high injury",2.185,0.218,3.879,42.6,1.586,9.889,2.07,19.45,27.92
+11430,QUEENS,2419,2,"Night & weekend, high injury",4.883,0.624,3.384,48.078,4.547,1.278,0.085,29.351,27.532
+11432,QUEENS,17384,1,Typical,0.065,-0.654,4.24,36.746,1.611,23.862,4.146,14.784,22.837
+11433,QUEENS,9943,1,Typical,0.837,-0.373,3.998,42.11,1.509,20.062,4.545,15.72,25.133
+11434,QUEENS,24009,2,"Night & weekend, high injury",2.136,-0.009,4.38,39.602,2.291,10.478,2.593,18.006,26.49
+11435,QUEENS,16040,1,Typical,0.611,0.221,4.205,37.762,0.935,16.881,4.447,18.061,24.582
+11436,QUEENS,5756,2,"Night & weekend, high injury",2.117,0.727,3.76,42.582,1.042,9.198,3.012,20.483,29.534
+11691,QUEENS,10499,1,Typical,-0.139,-1.077,4.021,33.279,2.0,24.182,5.804,12.573,24.564
+11692,QUEENS,2682,0,Outer residential: fewer but deadlier crashes,0.137,-1.159,3.428,35.72,1.491,19.647,4.886,14.392,25.205
+11693,QUEENS,2561,0,Outer residential: fewer but deadlier crashes,1.437,-0.811,3.408,37.134,2.343,11.285,7.315,15.111,29.129
+11694,QUEENS,2758,0,Outer residential: fewer but deadlier crashes,-0.697,-1.533,3.441,30.566,1.45,19.126,10.035,11.022,25.635
+11695,QUEENS,19,,Not grouped (fewer than 300 crashes),,,,,,,,,
+11697,QUEENS,259,,Not grouped (fewer than 300 crashes),,,,,,,,,
+12345,MANHATTAN,1,,Not grouped (fewer than 300 crashes),,,,,,,,,
