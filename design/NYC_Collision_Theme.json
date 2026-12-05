@@ -1,0 +1,14 @@
+{
+  "name": "NYC Collisions - Accessible",
+  "dataColors": ["#0072B2", "#D55E00", "#009E73", "#E69F00", "#CC79A7", "#56B4E9", "#333333", "#767676"],
+  "background": "#FFFFFF",
+  "foreground": "#191919",
+  "tableAccent": "#0072B2",
+  "minimum": "#EFF6FC",
+  "center": "#569AC9",
+  "maximum": "#083A70",
+  "null": "#BDBDBD",
+  "good": "#0072B2",
+  "neutral": "#767676",
+  "bad": "#D55E00"
+}
