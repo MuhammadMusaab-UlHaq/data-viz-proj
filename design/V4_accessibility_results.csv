@@ -1,0 +1,6 @@
+simulation,min_label_contrast_ratio,monotonic_luminance
+Normal,4.867510723922209,True
+Protanopia,4.5210694478879905,True
+Deuteranopia,4.542651524391652,True
+Tritanopia,4.599310733174933,True
+Grayscale,4.86751072392221,True
