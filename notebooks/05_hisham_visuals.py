@@ -55,10 +55,10 @@ def v4():
     ax.add_patch(Rectangle((4-.49,16-.49),.98,.98,fill=False,edgecolor='white',lw=2.3))
     cb=fig.colorbar(im,ax=ax,pad=.035,shrink=.78); cb.set_label('Recorded crashes'); cb.ax.yaxis.set_major_formatter(lambda x,pos:f'{x:,.0f}'); cb.outline.set_visible(False)
     fig.text(.12,.955,'V4 | Crashes peak during weekday commutes',fontsize=18,fontweight='bold'); fig.text(.12,.921,'Weekend early-morning counts are higher; Friday at 16:00 is the busiest cell.',fontsize=11,color=INK_SECONDARY)
-    fig.text(.12,.063,f'{vals.sum():,} crashes | July 2012–October 2026 | counts, not exposure-adjusted risk.',fontsize=10,color=INK_SECONDARY); fig.text(.12,.039,SOURCE,fontsize=9,color=INK_SECONDARY)
+    fig.text(.12,.063,f'{vals.sum():,} crashes | July 2012-October 2026 | counts, not exposure-adjusted risk.',fontsize=10,color=INK_SECONDARY); fig.text(.12,.039,SOURCE,fontsize=9,color=INK_SECONDARY)
     save(fig,'V4_hour_weekday_heatmap')
     z=df.loc[1:4].sum(); week=z.iloc[:5].mean(); weekend=z.iloc[5:].mean()
-    print(f'V4: {vals.sum():,} crashes; Friday 16:00 {df.loc[16,"Friday"]:,}; weekend/weekday 01:00–04:59 = {weekend/ week:.3f}; minimum label contrast {min(ratios):.2f}:1')
+    print(f'V4: {vals.sum():,} crashes; Friday 16:00 {df.loc[16,"Friday"]:,}; weekend/weekday 01:00-04:59 = {weekend/ week:.3f}; minimum label contrast {min(ratios):.2f}:1')
     # Quantitative check of every cell under each simulation; show the actual heatmap with no labels in the QA sheet.
     kinds=['Normal',*MATRICES,'Grayscale']; rgb=cmap(norm(vals))[...,:3]
     fig,axs=plt.subplots(1,5,figsize=(15,7),sharey=True); fig.subplots_adjust(top=.84,bottom=.17,wspace=.25,left=.07,right=.98)
@@ -73,7 +73,7 @@ def v4():
     fig.savefig(DESIGN/'V4_colourblind_checks.png'); plt.close(fig)
     pd.DataFrame(qa,columns=['simulation','min_label_contrast_ratio','monotonic_luminance']).to_csv(DESIGN/'V4_accessibility_results.csv',index=False)
     return df
-BINS=[0,15,24,34,44,54,64,74,110]; LABELS=['1–15','16–24','25–34','35–44','45–54','55–64','65–74','75+']; STATUSES=['Injured','Killed']
+BINS=[0,15,24,34,44,54,64,74,110]; LABELS=['1-15','16-24','25-34','35-44','45-54','55-64','65-74','75+']; STATUSES=['Injured','Killed']
 def v8():
     path=Path(os.environ.get('PERSONS_CLEAN_PATH', str(ROOT/'data/clean/persons_clean.csv')))
     if not path.exists(): print('V8 NOT GENERATED: missing cleaned person table'); return None
@@ -99,6 +99,6 @@ def v8():
         for b,p,n in zip(bars,shares[status],counts[status]): ax.text(p+maxval*.015,b.get_y()+b.get_height()/2,f'{p:.1f}% ({n:,})',va='center',fontsize=9,color=INK)
     axs[0].invert_yaxis(); axs[0].set_ylabel('Age group (years)')
     fig.text(.12,.94,'V8 | Age distribution of injured and killed people',fontsize=17,fontweight='bold'); fig.text(.12,.89,'Separate percentages allow comparison despite the large difference in total counts.',fontsize=11,color=INK_SECONDARY)
-    fig.text(.12,.11,f'Age unavailable: injured {missing.Injured:,} ({missing.Injured/totals.Injured:.1%}); killed {missing.Killed:,} ({missing.Killed/totals.Killed:.1%}).',fontsize=10,color=INK_SECONDARY); fig.text(.12,.075,'July 2012–October 2026 | victims with valid recorded age only in bars; not age-specific risk.',fontsize=9,color=INK_SECONDARY); fig.text(.12,.04,SOURCE,fontsize=9,color=INK_SECONDARY)
+    fig.text(.12,.11,f'Age unavailable: injured {missing.Injured:,} ({missing.Injured/totals.Injured:.1%}); killed {missing.Killed:,} ({missing.Killed/totals.Killed:.1%}).',fontsize=10,color=INK_SECONDARY); fig.text(.12,.075,'July 2012-October 2026 | victims with valid recorded age only in bars; not age-specific risk.',fontsize=9,color=INK_SECONDARY); fig.text(.12,.04,SOURCE,fontsize=9,color=INK_SECONDARY)
     save(fig,'V8_victim_age'); print('V8 generated. Highest known-age share:',shares.idxmax().to_dict()); return out
 if __name__=='__main__': v4(); v8()
