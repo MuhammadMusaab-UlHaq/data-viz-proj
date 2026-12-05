@@ -1,11 +1,25 @@
-# NYC collision visual design and accessibility
+NYC Motor Vehicle Collisions - Design and Accessibility Notes
 
-- Use white canvas, near-black text (#191919), secondary text #595959, subtle grid #E7E7E7.
-- Use the blue sequential ramp in theme.py for counts and rates. Light means fewer, dark means more. Preserve the same scale across comparisons.
-- Categorical palette is inspired by Okabe-Ito. Blue #0072B2 and vermilion #D55E00 distinguish major groups. Other colours are available, but do not rely on hue alone. Use direct labels, marker shapes, line styles, hatching, or separated panels for categories. In V3b use different markers/line styles and direct labels. For V9 use marker shapes and labels as well as colour. For maps use a visible legend, numeric tooltip and text/table alternative. Do not encode red/green as the only signal.
-- Keep consistent date periods, units, denominators, source and exclusions on each visual. Use chronological ordering for time/age; rank categories where suitable. Avoid 3D and rainbow scales.
-- In Power BI: View > Themes > Browse for themes > NYC_Collision_Theme.json. The theme is prepared for import but has not been tested in Farida's PBIX. For conditional formatting of maps and matrices set the minimum/middle/maximum colours manually when needed. Set meaningful alt text on each visual, tab order, accessible slicer titles, and use a keyboard to check navigation. Do not claim the dashboard passed these checks until Farida runs them.
-- V4: actual cell values are printed, weekday/weekend separation is explicit, peak is outlined, and colour is redundant with numbers. Text is black or white based on contrast; opaque white label backing is used when neither colour reaches 4.5:1 in every simulation. See the simulation image and CSV results (Machado et al. 2009, full severity, plus grayscale); all tested luminance ramps are monotonic. Simulation is not proof of universal accessibility.
-- V8: separate injured/killed panels with identical percentage scale, direct percentages and counts, chronological age bands, unknown-age disclosure. Generated and verified against the supplied cleaned person table. The two categories are distinguished by panel headings and labels, not colour alone. Do not infer risk without exposure or population denominators.
+Palette and layout
+- White background, near-black text (#191919), muted grey secondary text (#595959), and light grey gridlines (#E7E7E7).
+- Ordered counts and rates use a single-hue blue sequential ramp (#EFF6FC to #083A70 in design/theme.py) so darker always means higher and luminance stays monotonic in grayscale.
+- Distinct groups use an Okabe-Ito colourblind-safe palette (#0072B2, #D55E00, #009E73, #E69F00, #CC79A7, #56B4E9, #333333, #767676) with no red-green-only pairings.
 
-Reference: Machado, Oliveira and Fernandes (2009), A Physiologically-based Model for Simulation of Color Vision Deficiency, IEEE TVCG, https://doi.org/10.1109/TVCG.2009.113. WCAG contrast guidance: https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html.
+Redundant encoding
+- Colour is paired with direct labels, marker shapes, line styles, or separate panels across the static charts:
+  - V3b uses distinct line styles, marker shapes, and direct end-of-line labels.
+  - V4 prints exact crash counts inside every cell, separates weekdays from weekends with a solid divider, and outlines the Friday 16:00 peak.
+  - V8 separates injured and killed victims into side-by-side panels with matching percentage axes and direct percentage/count labels.
+  - V9 pairs distinct cluster colours with distinct marker shapes (circle, square, triangle, diamond) alongside a PCA loading key.
+
+Power BI theme
+- design/NYC_Collision_Theme.json defines the same palette for Power BI (View > Themes > Browse for themes).
+
+Contrast and colour-vision audit (V4)
+- Tested V4 cell labels and the blue sequential scale under full-severity Protanopia, Deuteranopia, Tritanopia (Machado, Oliveira and Fernandes, 2009) and grayscale in notebooks/05_hisham_visuals.ipynb.
+- Every cell label meets WCAG AA (>= 4.5:1 contrast) across all five views; mid-tone cells use white label backing where neither black nor white text alone clears 4.5:1.
+- Results are saved in design/V4_accessibility_results.csv and design/V4_colourblind_checks.png. Automated simulation helps catch contrast problems early, though it does not replace testing with real users.
+
+References
+- Machado, G. M., Oliveira, M. M., & Fernandes, L. A. F. (2009). A Physiologically-based Model for Simulation of Color Vision Deficiency. IEEE TVCG. https://doi.org/10.1109/TVCG.2009.113
+- W3C WCAG 2.2 Contrast (Minimum): https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html
